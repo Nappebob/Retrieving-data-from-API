@@ -3,7 +3,7 @@ import { formatEspnDateParam } from "../utils/date";
 
 
 const ESPN_NHL_SCOREBOARD_URL =
-  "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard";
+  "";
 
 type RawScoreboardResponse = {
   events?: any[];
